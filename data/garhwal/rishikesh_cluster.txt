@@ -1,0 +1,29 @@
+Region: Garhwal
+Destination: Rishikesh
+Type: Spiritual + Adventure
+
+Gateway & Route Logic:
+- Easily accessible from Haridwar and Dehradun.
+- Base city for Garhwal exploration.
+- Starting point for Char Dham routes.
+
+Main Attraction:
+- Triveni Ghat
+- Laxman Jhula
+- Ram Jhula
+- Parmarth Niketan Ashram
+
+Adventure:
+- River Rafting on Ganga
+- Camping
+- Bungee Jumping
+- Yoga retreats
+
+Nearby Exploration:
+- Neelkanth Mahadev Temple
+- Rajaji National Park
+- Devprayag (Ganga confluence)
+
+Best Time:
+- October to March
+- February to April for rafting

@@ -1,0 +1,23 @@
+Region: Kumaun
+Destination: Ranikhet
+Type: Scenic Hill Station
+
+Gateway & Route Logic:
+- Haldwani is main entry point into Kumaon region.
+- Route: Haldwani → Ranikhet (approx 3 hours via NH109).
+- Ideal first stop before deeper mountain travel.
+
+Main Attraction:
+- Chaubatia Gardens
+- Jhula Devi Temple
+- Majhkhali Viewpoint
+- Himalayan panoramic views
+
+Nearby Exploration:
+- Almora
+- Kausani
+- Binsar Wildlife Sanctuary
+
+Travel Planning Notes:
+- Good acclimatization stop.
+- Calm and less crowded.

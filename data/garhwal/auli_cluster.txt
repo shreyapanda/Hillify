@@ -1,0 +1,24 @@
+Region: Garhwal
+Destination: Auli
+Type: Snow + Scenic + Skiing
+
+Gateway & Route Logic:
+- Reach via Dehradun → Rishikesh → Joshimath.
+- Joshimath is base town.
+- Auli is 16 km from Joshimath.
+- Ropeway connects Joshimath to Auli.
+
+Main Attraction:
+- Auli Ropeway
+- Skiing slopes
+- Nanda Devi Peak view
+- Gurson Bugyal trek
+
+Nearby Exploration:
+- Joshimath
+- Badrinath (can combine trip)
+- Valley of Flowers (seasonal)
+
+Best Time:
+- December to March (Snow)
+- March to June (Pleasant)

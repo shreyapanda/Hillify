@@ -1,0 +1,9 @@
+langchain
+langgraph
+langchain-community
+faiss-cpu
+sentence-transformers
+pydantic
+python-dotenv
+streamlit
+tiktoken

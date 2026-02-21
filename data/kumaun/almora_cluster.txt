@@ -1,0 +1,22 @@
+Region: Kumaun
+Destination: Almora
+Type: Cultural + Scenic
+
+Gateway & Route Logic:
+- Accessible via Haldwani → Almora (via NH109).
+- Often combined with Ranikhet and Kausani.
+
+Main Attraction:
+- Kasar Devi Temple
+- Bright End Corner
+- Chitai Golu Devta Temple
+- Cultural heritage streets
+
+Nearby Exploration:
+- Binsar
+- Jageshwar Temples
+- Kausani
+
+Best Time:
+- March to June
+- September to November

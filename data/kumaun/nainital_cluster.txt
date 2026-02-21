@@ -1,0 +1,22 @@
+Region: Kumaun
+Destination: Nainital
+Type: Lake + Scenic
+
+Gateway & Route Logic:
+- Haldwani / Kathgodam is nearest railhead.
+- Route: Haldwani → Nainital (approx 1.5 hours).
+
+Main Attraction:
+- Naini Lake boating
+- Snow View Point
+- Naina Devi Temple
+- Mall Road
+
+Nearby Exploration:
+- Bhimtal
+- Sattal
+- Mukteshwar
+
+Best Time:
+- March to June
+- October to December
