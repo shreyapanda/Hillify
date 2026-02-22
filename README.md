@@ -1,4 +1,4 @@
-\# 🏔 Hillify – Intelligent Travel Planning System for Uttarakhand
+Hillify – Intelligent Travel Planning System for Uttarakhand
 
 
 
@@ -10,9 +10,7 @@ The system integrates Retrieval-Augmented Generation (RAG) with local Large Lang
 
 ---
 
-
-
-\## 🚀 Project Overview
+ Project Overview
 
 
 
@@ -45,8 +43,7 @@ The entire pipeline runs locally using \*\*Mistral via Ollama\*\*, ensuring priv
 ---
 
 
-
-\## 🧠 System Architecture
+ System Architecture
 
 
 
@@ -81,8 +78,7 @@ Structured Multi-Day Travel Plan
 ---
 
 
-
-\## 🌍 Core Features
+ Core Features
 
 
 
@@ -127,16 +123,14 @@ Structured Multi-Day Travel Plan
 \- Mistral Model
 
 
-
-\### Frontend
+ Frontend
 
 \- React
 
 \- Vite
 
 
-
-\### AI Architecture
+AI Architecture
 
 \- Retrieval-Augmented Generation (RAG)
 
@@ -150,13 +144,10 @@ Structured Multi-Day Travel Plan
 
 ---
 
+ Installation Guide
 
 
-\## ⚙ Installation Guide
-
-
-
-\### 1️⃣ Clone Repository
+ Clone Repository
 
 
 
