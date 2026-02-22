@@ -103,12 +103,9 @@ Structured Multi-Day Travel Plan
 ---
 
 
+ Technology Stack
 
-\## 🛠 Technology Stack
-
-
-
-\### Backend
+Backend
 
 \- FastAPI
 
